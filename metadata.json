@@ -1,0 +1,6 @@
+{
+  "name": "HEALTHCARE CONVERSATIONAL AI",
+  "description": "Clinical Research and Evidence-Based Medicine Assistant powered by GenAI Pioneer.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
